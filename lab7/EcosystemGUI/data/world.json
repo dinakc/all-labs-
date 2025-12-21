@@ -1,0 +1,82 @@
+{
+  "width": 6,
+  "height": 5,
+  "tiles": [
+    {
+      "x": 0,
+      "y": 0,
+      "water": 6,
+      "temperature": 5,
+      "nutrients": 7,
+      "creatures": [
+        { "type": "Plant", "species": "Grass" },
+        { "type": "Plant", "species": "Grass" }
+      ]
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "water": 5,
+      "temperature": 6,
+      "nutrients": 6,
+      "creatures": [
+        { "type": "Bird", "species": "Sparrow" }
+      ]
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "water": 4,
+      "temperature": 7,
+      "nutrients": 5,
+      "creatures": []
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "water": 7,
+      "temperature": 4,
+      "nutrients": 8,
+      "creatures": [
+        { "type": "Plant", "species": "Tree" }
+      ]
+    },
+
+    {
+      "x": 0,
+      "y": 1,
+      "water": 3,
+      "temperature": 5,
+      "nutrients": 4,
+      "creatures": []
+    },
+    {
+      "x": 1,
+      "y": 1,
+      "water": 6,
+      "temperature": 5,
+      "nutrients": 7,
+      "creatures": [
+        { "type": "Plant", "species": "Bush" }
+      ]
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "water": 5,
+      "temperature": 6,
+      "nutrients": 6,
+      "creatures": [
+        { "type": "Bird", "species": "Crow" }
+      ]
+    },
+    {
+      "x": 3,
+      "y": 1,
+      "water": 4,
+      "temperature": 7,
+      "nutrients": 5,
+      "creatures": []
+    }
+  ]
+}
